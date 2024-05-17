@@ -1,1 +1,1 @@
-## You can find the wiki here: https://docs.artillex-studios.com/axrewards.html
+## You can find the wiki here: https://docs.artillex-studios.com/axtrade.html
